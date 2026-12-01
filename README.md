@@ -64,3 +64,10 @@ Tests mock the TradingView API call, so they run offline.
 Este repo incluye un equipo de subagentes de Claude Code (CEO, CFO, CTO, CRO, CCO,
 General Counsel, CISO, COO, CMO, CPO, CHRO) y el comando `/comite-ejecutivo`.
 Ver [docs/staff-ejecutivo.md](docs/staff-ejecutivo.md).
+
+## Family Office de agentes
+
+Equipo de asesores de un Family Office simulado (Director, CIO, Contralor, Fiscal,
+Legal y Estructuras, Gobierno Familiar, Inversiones Directas, Riesgos y Protección,
+Filantropía y Consejero Independiente) y el comando `/family-office`.
+Ver [docs/family-office.md](docs/family-office.md).
